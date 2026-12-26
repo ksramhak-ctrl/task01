@@ -23,7 +23,7 @@
         </style>
     </head>
      <body>
-        <h2>ENTER TWO NUMBER</h2>
+        <h2>ENTER NUMBERS</h2>
 <form method="post">
     <input type="number" name="num1" placeholder="Enter first number" required>
     <br><br>
